@@ -32,7 +32,8 @@ In some cases it is not theoretically possible to port to another MCU due to fla
 The crystal is in HC49-SD package, 8MHz and 18pF load capacitance.
 If clystal with the same load capacitance is missing the other one can be taken. The values of load capacitors should be fixed as follows:<br />
 Cl1 = Cl2 = 2 * (Cl - Cs) = 2 * (18pF - 3pF) = 30pF<br />
-Cl1 = Cl2 = 2 * (Cl - Cs) = 2 * (16pF - 3pF) = 26pF.<br /><br />
+Cl1 = Cl2 = 2 * (Cl - Cs) = 2 * (16pF - 3pF) = 26pF.<br />
+where Cl1,Cl2 - load capacitors value for crystal; Cl - load capacitance from datasheet; Cs - stray capacitance of the PCB, approximate value.<br />
 Resistors, capacitors, LEDs are in the 0805 package. Pinheaders with 2.54mm step.<br />
 Parts for adapters are not included in the BOM file but it is just a few pinheaders and TSOP-48 socket. TSOP-48 socket can be bought on https://www.ebay.com.
 Another option is to order a TSOP-48 adapter for TL866.<br />
