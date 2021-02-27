@@ -8,6 +8,7 @@ Welcome to the nand_programmer wiki!
   <li><a href="#soldering">Soldering</a></li>
   <li><a href="#burn_firmware">Burn firmware</a></li>
   <li><a href="#add_nand_chip">Add new parallel NAND chip</a></li>
+  <li><a href="#add_spi_chip">Add new SPI chip</a></li>
 </ol>
 
 <a name="pcb"/>
