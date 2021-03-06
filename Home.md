@@ -10,6 +10,7 @@ Welcome to the nand_programmer wiki!
   <li><a href="#add_nand_chip">Add new parallel NAND chip</a></li>
   <li><a href="#add_spi_chip">Add new SPI chip</a></li>
   <li><a href="#nand_chip_connection">Parallel NAND chip connection</a></li>
+  <li><a href="#spi_chip_connection">SPI chip connection</a></li>
 </ol>
 
 <a name="pcb"/>
@@ -192,6 +193,16 @@ Example Samsung AT25SF041:<br />
 <h1>Parallel NAND chip connection</h1>
 Parallel NAND chip can be connected to NANDO using a socket adapter or soldered adapter. Soldered adapter provides a more reliable connection. In most cases simple connection with wires will not work.<br/>
 Make sure keys of adapter and board match:<br/>
-<img src="img/parallel_nand_connection1.jpeg" width="800"><br /><br/>
-At the moment NANDO supports 3.3V 8-bit parallel NAND with following pinout:<br/>
+<img src="img/parallel_nand_connection1.jpeg" width="800"><br /><br />
+At the moment NANDO supports 3.3V 8-bit parallel NAND with following pinout:<br />
 <img src="img/parallel_nand_pinout.jpeg"><br />
+
+<a name="spi_chip_connection"/>
+<h1>SPI chip connection</h1>
+NANDO supports 3.3V SPI chip programming. The chip can be connected by wires or using adapter according to following schema:<br />
+<img src="img/spi_chip_connection.jpeg" width="800"><br /><br />
+Make sure RESET and WP are connected to VCC.<br />
+<img src="img/spi_chip_connection2.jpeg"><br />
+Currently one soldering adapter is available for following pinout:<br />
+<img src="img/spi_chip_pinout.jpeg"><br />
+<img src="img/spi_chip_connection3.jpeg" width="800"><br />
