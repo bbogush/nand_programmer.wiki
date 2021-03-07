@@ -12,6 +12,7 @@ Welcome to the nand_programmer wiki!
   <li><a href="#nand_chip_connection">Parallel NAND chip connection</a></li>
   <li><a href="#spi_chip_connection">SPI chip connection</a></li>
   <li><a href="#programmer_settings">Programmer settings</a></li>
+  <li><a href="#programmer_operations">Programmer operations</a></li>
 </ol>
 
 <a name="pcb"/>
@@ -215,4 +216,14 @@ Currently one soldering adapter is available for following pinout:<br />
   <li><i>Skip bad blocks</i> - skip read/write/erase of bad blocks. Bad blocks are read once for chip before read/write/erase operation.
   Bad block is considered bad if a specific page spare area byte contains non-0xFF value.</li>
   <li><i>Include spare area</i> - read/write page spare area along with main area.</li>
+</ul>
+
+<a name="programmer_operations"/>
+<h1>Programmer operations</h1>
+<ul>
+  <li><i>Read ID</i> - read chip ID including manufacture, device and other information.</li>
+  <li><i>Erase</i> - full chip erase.</li>
+  <li><i>Read</i> - full chip read.</li>
+  <li><i>Write</i> - write of buffer to chip.</li>
+  <li><i>Read bad blocks</i> - read all bad blocks.</li>
 </ul>
