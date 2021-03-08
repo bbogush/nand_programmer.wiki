@@ -16,7 +16,7 @@ Welcome to the nand_programmer wiki!
   <li><a href="#programmer_operations">Programmer operations</a></li>
 </ol>
 
-<a name="pcb"/>
+<a name="faq"/>
 <h1>FAQ</h1>
 <ul>
   <li>
@@ -36,7 +36,7 @@ Welcome to the nand_programmer wiki!
     - TSOP-48 socket does not provide reliable connection for unsoldered NAND because pins are not flat.
     Try to use a "soldering adapter" or adjust NAND in the socket.<br />
     - No connection between MCU and adapter/NAND. Try to check connections by tester.<br />
-    - Stay capacitance. Make sure no flux leftovers after soldering.<br />
+    - Stray capacitance. Make sure no flux leftovers after soldering.<br />
     - Chip is not supported. Check pinout and voltage are supported.<br />
     - Wrong configuration. If a new chip was added make sure configuration is correct.<br />
   </li>
