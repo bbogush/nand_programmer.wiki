@@ -4,6 +4,7 @@ Welcome to the nand_programmer wiki!
 
 <ol>
   <li><a href="#faq">FAQ</a></li>
+  <li><a href="#issues_and_limitations">Issues and limitations</a></li>
   <li><a href="PCB">PCB</a></li>
   <li><a href="Components">Board components</a></li>
   <li><a href="Soldering">Soldering</a></li>
@@ -46,4 +47,11 @@ Welcome to the nand_programmer wiki!
     <h3>Which MCUs project supports?</h3>
     Currently only one MCU STM32F103VCT6 is supported. The project can be ported to MCU which contains FSMC and SPI interfaces, 256MB flash and 64 SRAM.
   </li>
+</ul>
+
+<a name="issues_and_limitations"/>
+<h1>Issues and Limitations</h1>
+<ul>
+  <li>Low flash write speed on Windows 10. Probably issue with driver.</li>
+  <li>No support of ECC calculation. In order to some device firmware dump with spare area maybe required.</li>
 </ul>
