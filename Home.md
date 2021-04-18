@@ -15,6 +15,7 @@ Welcome to the nand_programmer wiki!
   <li><a href="#programmer_settings">Programmer settings</a></li>
   <li><a href="#programmer_operations">Programmer operations</a></li>
   <li><a href="Build">Software build</a></li>
+  <li><a href="KiCad">PCB changes (KiCad)</a></li>
 </ol>
 
 <a name="faq"/>
