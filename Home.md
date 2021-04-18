@@ -14,6 +14,7 @@ Welcome to the nand_programmer wiki!
   <li><a href="#spi_chip_connection">SPI chip connection</a></li>
   <li><a href="#programmer_settings">Programmer settings</a></li>
   <li><a href="#programmer_operations">Programmer operations</a></li>
+  <li><a href="Build.md">Software build</a></li>
 </ol>
 
 <a name="faq"/>
