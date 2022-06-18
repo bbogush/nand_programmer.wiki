@@ -30,7 +30,7 @@ Linux x32/x64, Windows x64.
 <h2>Host application</h2>
 <h3>Linux</h3>
 <ul>
-  <li>sudo apt-get install libboost-all-dev</li>
+  <li>sudo apt-get install libboost-all-dev mesa-common-dev libglu1-mesa-dev</li>
   <li>Install Qt5.x</li>
   <li>Open ~/dev/nand_programmer/nand_programmer/qt/qt.pro with QtCreator.</li>
   <li>Go to Projects->Build->Build Steps->Add Build Step->Make. Add "install" to "Make arguments".</li>
