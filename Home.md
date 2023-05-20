@@ -52,6 +52,5 @@ Welcome to the nand_programmer wiki!
 <a name="issues_and_limitations"/>
 <h1>Issues and Limitations</h1>
 <ul>
-  <li>Low flash write speed on Windows 10. Probably issue with driver.</li>
-  <li>No support of ECC calculation. In order to recover some device firmware the dump with spare area is required.</li>
+  <li>No support of ECC calculation. In order to copy device firmware dump with spare area maybe required.</li>
 </ul>
